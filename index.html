@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>种地大王朔朔姐的田厨手记 · 饥荒联机版</title><link rel="stylesheet" href="assets/site.css"></head><body>
+<header class="masthead">
+ <div class="shell masthead-inner">
+   <div class="identity"><span class="seal" aria-hidden="true">田</span><span class="wordmark">种地大王朔朔姐的田厨手记</span></div>
+   <nav class="main-nav" aria-label="手记目录">
+     <button type="button" data-tab="plants" aria-pressed="true">植物</button>
+     <button type="button" data-tab="fertilizers" aria-pressed="false">肥料</button>
+     <button type="button" data-tab="recipes" aria-pressed="false">料理</button>
+     <button type="button" data-tab="lab" aria-pressed="false">试锅</button>
+   </nav>
+ </div>
+</header>
+<main class="shell">
+ <div class="intro">
+   <div><h1 id="page-title">植物图鉴</h1><p id="page-subtitle">查应季作物、养分变化和收成</p></div>
+   <div class="search-wrap"><label for="search">查找条目</label><input id="search" class="search" type="search" autocomplete="off" placeholder="例如 玉米、必忘我"></div>
+ </div>
+ <div class="workbench">
+   <section class="catalog" aria-labelledby="page-title">
+     <div class="filters"><div id="filters" class="chips" aria-label="筛选条目"></div><div id="count" class="count" role="status"></div></div>
+     <p id="keyline" class="keyline">养分顺序　催长剂 / 堆肥 / 粪肥</p>
+     <div id="catalog-actions" class="page-actions"></div>
+     <div id="cards" class="cards"></div>
+     <div id="recipe-pages" aria-label="食谱翻页"></div>
+   </section>
+   <article id="detail" class="detail" tabindex="-1" aria-label="条目详情"></article>
+ </div>
+ <section id="kitchen-lab" class="lab" aria-label="料理试锅" tabindex="-1" hidden></section>
+ <footer class="page-number">
+   <span>《饥荒联机版》非官方玩家图鉴</span>
+   <div class="source-links"><button id="show-credits" type="button">资料与贴图</button><a href="https://www.dstcraft.com/farming" target="_blank" rel="noopener noreferrer">种植数据</a><a href="https://dontstarve.huijiwiki.com/wiki/烹饪" target="_blank" rel="noopener noreferrer">烹饪资料</a></div>
+ </footer>
+ <details class="photo-credits" id="photo-credits"><summary>资料与贴图来源</summary><p>本图鉴的植物阶段、肥料和菜品均为原创卡通示意。锅料理依据联机版游戏规则计算，茶铺与冬季盛宴使用各自的制作配方。</p><ul id="photo-credits-list"></ul></details>
+</main><script src="assets/site.js"></script></body></html>
